@@ -14,7 +14,21 @@ Julia / Omniscape = connectivity modelling
 QGIS / HNAT = habitat network analysis
 Artportalen / Artfakta scripts = species observations and conservation status
 
-The project is currently at the concept / roadmap stage.
+The project is currently at the concept / roadmap stage, with one working QGIS
+Python Console experiment for Lantmateriet height data.
+
+## Current working experiment
+
+`qgis_lantmateriet_nmt_lidar_latest_mhm_auto.py` searches the current QGIS map
+view through the Lantmateriet height-data STAC API, discovers the geographically
+relevant `mhm-*` NMT collections, downloads GeoTIFF height tiles and optionally
+the latest `dsm-skoglig-copc` point cloud tiles, then adds the results to QGIS.
+Credentials are requested interactively and must never be stored in the script
+or repository. The implementation is an exploratory console script, not yet a
+stable GeoKombajn module or plugin.
+
+See `geokombajn_lantmateriet_stac_insights_updated.md` for the confirmed product,
+authentication, collection-selection and safety findings.
 
 ⸻
 
